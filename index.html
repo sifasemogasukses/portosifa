@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Sifa Rahmawati - Portfolio</title>
+  <link rel="icon" href="data:,">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css">
+</head>
+
+<body>
+
+  <!-- Header Section Code -->
+
+  <header class="header">
+    <a href="#home" class="logo">Sifa Rahmawati</a>
+
+    <i class="ph ph-list" id="menu-icon" role="button" aria-label="Toggle menu"></i>
+
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+  <!-- Home Section -->
+  <section class="home" id="home">
+    <div class="home-img">
+      <img src="assets/Profile.jpeg" alt="Photo of Sifa Rahmawati">
+    </div>
+
+    <div class="home-content">
+      <h3>Hello, Myself</h3>
+      <h1>Sifa Rahmawati</h1>
+      <h3>And I'm <span class="multiple-text"></span></h3>
+      <p>I’m  a sophomore Informatics student with a growing interest in technology.</p>
+
+      <div class="social-media">
+        <a href="https://github.com/sifasemogasukses" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+        <a href="https://www.linkedin.com/in/sifarahmawati/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+        <a href="https://www.instagram.com/104alr.sif" target="_blank" rel="noopener" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+        <a href="mailto:sifa.5250411055@student.uty.ac.id" aria-label="Email"><i class="ph ph-at"></i></a>
+      </div>
+      <a href="#contact" class="btn">Contact Me</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+
+  <section class="about" id="about">
+    <div class="about-content">
+      <h2 class="heading">About <span>Me</span></h2>
+      <h3>I'm an <span>Undergraduate Informatics Student</span></h3>
+      <p>As I begin my journey in Informatic Fields.
+        This portfolio shows my skills and the projects I am currently working on.
+      </p>
+      <a href="#projects" class="btn">See My Projects</a>
+    </div>
+
+    <div class="about-img">
+      <img src="assets/Profile.jpeg" alt="Sifa Rahmawati, informatics student">
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+
+  <section class="skills" id="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+      <div class="skills-box">
+        <i class="ph ph-code"></i>
+        <h3>Web Development</h3>
+        <p>Building simple web pages with HTML, CSS, and JavaScript.</p>
+      </div>
+
+      <div class="skills-box">
+        <i class="ph ph-file-py"></i>
+        <h3>Python</h3>
+        <p>Writing programs with the Python programming language.</p>
+      </div>
+
+      <div class="skills-box">
+        <i class="ph ph-database"></i>
+        <h3>Database</h3>
+        <p>Storing and managing data with PostgreSQL and SQLite.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+
+  <section class="projects" id="projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="projects-container">
+      <div class="projects-box">
+        <img src="assets/nilai.png" alt="Screenshot of the student grading system">
+        <h3>Student Grading System</h3>
+        <p>A Python program that calculates average scores, with input validation and error handling.</p>
+      </div>
+
+      <div class="projects-box">
+        <img src="assets/kasrt.png" alt="Screenshot of the Kas RT Digital web">
+        <h3>Kas RT Digital</h3>
+        <p>A web app for managing cash transactions (CRUD), settings, and balance calculation.</p>
+      </div>
+
+      <div class="projects-box">
+        <img src="assets/database.png" alt="Screenshot of the project database tables">
+        <h3>Database Management</h3>
+        <p>Managing Database with postgreesql for a rent projects.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact Section -->
+
+  <section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <form id="contact-form" novalidate>
+      <div class="input-box">
+        <input type="text" name="name" placeholder="Full Name" aria-label="Full Name">
+        <input type="email" name="email" placeholder="Email Address" aria-label="Email Address">
+      </div>
+      <div class="input-box">
+        <input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone Number">
+        <input type="text" name="subject" placeholder="Email Subject" aria-label="Email Subject">
+      </div>
+      <textarea name="message" cols="30" rows="10" placeholder="Your Message" aria-label="Your Message"></textarea>
+      <input type="submit" value="Send Message" class="btn">
+      <p id="form-status" role="status"></p>
+    </form>
+
+  </section>
+
+  </main>
+
+  <!-- Footer -->
+
+  <footer class="footer">
+    <div class="social">
+      <a href="https://github.com/sifasemogasukses" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+      <a href="https://www.linkedin.com/in/sifarahmawati/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+      <a href="https://www.instagram.com/104alr.sif" target="_blank" rel="noopener" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+      <a href="mailto:sifa.5250411055@student.uty.ac.id" aria-label="Email"><i class="ph ph-at"></i></a>
+    </div>
+    <p class="copyright">
+      &copy;Sifa Rahmawati - All Rights Reserved
+    </p>
+  </footer>
+
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
