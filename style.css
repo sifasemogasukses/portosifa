@@ -302,6 +302,34 @@ span {
     margin-bottom: 1.5rem;
 }
 
+.biodata {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.biodata div {
+    border-left: 0.4rem solid var(--main-color);
+    padding-left: 1.5rem;
+}
+
+.biodata dt {
+    font-size: 1.4rem;
+}
+
+.biodata dd {
+    font-size: 1.6rem;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 617px) {
+    .biodata {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Contact Section */
 
 .contact {
